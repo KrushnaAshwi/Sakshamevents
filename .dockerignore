@@ -1,0 +1,51 @@
+# Dependencies & build artifacts
+node_modules
+.output
+dist
+dist-ssr
+
+# Environment files (secrets must be passed as build-args or runtime env vars)
+.env
+.env.*
+*.local
+
+# Nitro / TanStack temp dirs
+.tanstack
+.nitro
+.vinxi
+
+# Platform-specific configs (not needed in image)
+.netlify
+.vercel
+.wrangler
+.dev.vars
+
+# Source control
+.git
+.gitignore
+
+# Editor & OS noise
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Test files (if any)
+coverage
+*.test.*
+*.spec.*
+
+# Docker files themselves
+Dockerfile*
+docker-compose*.yml
+.dockerignore
